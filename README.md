@@ -26,7 +26,7 @@ The goal is to provide actionable insights that help the business improve operat
 ---
 
 ## 📸 Dashboard Preview
-![Coffee Dashboard](dashboard_screenshot.png)
+![Coffee Dashboard](dashboard_screenshot.jpg)
 
 ---
 
