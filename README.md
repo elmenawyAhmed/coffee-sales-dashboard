@@ -6,20 +6,13 @@ When should a coffee shop schedule extra staff, and which drinks should it stock
 
 ![Power BI dashboard showing coffee sales by product, time and payment method](./dashboard_screenshot.jpg)
 
-## Findings
+## Reading the dashboard
 
-| Question | Result in this dataset |
-| --- | --- |
-| How much income was recorded? | 9.99K |
-| Which day led sales? | Tuesday |
-| Which hour led sales? | 9 AM |
-| Which drinks were most popular? | Latte, Americano with Milk and Cappuccino |
-| How did sales vary across the day? | Morning and night sales each exceeded afternoon sales. |
-| How did customers pay? | All recorded payments were by card. |
+The preview shows **7.61K** in total income, **Saturday** as the top selling day and **11:00** as the top selling hour. These figures describe the displayed view. Check the active filters and date range in Power BI before comparing them with another view.
 
 ## Staffing decision
 
-Check hourly sales for each weekday before adding a shift. Tuesday and 9 AM lead their respective rankings, but those totals alone do not tell us whether Tuesday at 9 AM was the busiest slot.
+Compare hourly sales within each weekday before adding a shift. The busiest day and busiest hour are separate rankings. They do not establish that Saturday at 11:00 was the busiest individual time slot.
 
 ## Explore the report
 
