@@ -1,39 +1,26 @@
-# coffee-sales-dashboard
-# ☕ Coffee Sales Dashboard
+# Coffee Sales Dashboard
 
-## 📊 Project Overview
-This dashboard analyzes **coffee shop sales data** to identify key trends and insights.  
-It highlights the top-selling products, busiest sales hours, customer preferences, and payment types.  
-The goal is to provide actionable insights that help the business improve operations and maximize revenue.
+When should a coffee shop schedule extra staff, and which drinks should it stock for the rush? This Power BI report explores sales by hour, weekday, drink and payment method.
 
----
+[Download the Power BI report](./Coffee_Sales.pbix) · [View the full-size dashboard](./dashboard_screenshot.jpg)
 
-## 🔑 Key Insights
-- **Total Income:** 9.99K  
-- **Top Selling Day:** Tuesday  
-- **Top Selling Hour:** 9 AM  
-- **Most Popular Drinks:** Latte, Americano with Milk, Cappuccino  
-- **Sales by Time of Day:** Morning & Night sales dominate over Afternoon  
-- **Payment Method:** 100% Card  
+![Power BI dashboard showing coffee sales by product, time and payment method](./dashboard_screenshot.jpg)
 
----
+## Findings
 
-## 🛠 Tools Used
-- **Power BI** → Data visualization & dashboard design  
-- **Excel/CSV** → Data source  
-- **DAX** → For calculated measures (e.g., weekday/weekend classification, top-selling hour)
+| Question | Result in this dataset |
+| --- | --- |
+| How much income was recorded? | 9.99K |
+| Which day led sales? | Tuesday |
+| Which hour led sales? | 9 AM |
+| Which drinks were most popular? | Latte, Americano with Milk and Cappuccino |
+| How did sales vary across the day? | Morning and night sales each exceeded afternoon sales. |
+| How did customers pay? | All recorded payments were by card. |
 
----
+## Staffing decision
 
-## 📸 Dashboard Preview
-![Coffee Dashboard](dashboard_screenshot.jpg)
+Check hourly sales for each weekday before adding a shift. Tuesday and 9 AM lead their respective rankings, but those totals alone do not tell us whether Tuesday at 9 AM was the busiest slot.
 
----
+## Explore the report
 
-## 🎯 Skills Demonstrated
-- Data cleaning & preparation  
-- Building interactive dashboards in Power BI  
-- Applying DAX for calculations  
-- Data storytelling & business insights
-
----
+Open `Coffee_Sales.pbix` in Power BI Desktop to explore the visuals and inspect the DAX calculations for weekday classification and peak sales hour. The report uses Excel/CSV data. Refreshing it may require reconnecting the original source file.
